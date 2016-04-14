@@ -1,1 +1,2 @@
-The built jar is in the directory - target. Please note this is compiled with java 1.8, so make sure JMeter is using Java 8 as well. According to information on Internet: "First and foremost, JMeter 2.12 is now fully compliant with Java 8."
+The built jar is in the directory - target. Please note this was originally compiled with java 1.8, so at the past it was necessary to make sure JMeter was using Java 8 as well. According to information on Internet: "First and foremost, JMeter 2.12 is now fully compliant with Java 8."
+Now 1.7 is used at compilation so it would be functional if JMeter is using Java 7 or 8.
