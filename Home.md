@@ -12,4 +12,4 @@ As seen in the screenshot it has the following features:
 - content-type. Values: auto, text/plain, text/xml, text/html, application/xml, application/gzip. If other types are required then the project needs to be updated and rebuilt.
 - buttons to Add and Remove attachments
 
-Other than that the sampler behaves just as other ordinary sampler
+Other than that the sampler behaves just as other ordinary sampler.
