@@ -13,3 +13,19 @@ As seen in the screenshot it has the following features:
 - buttons to Add and Remove attachments
 
 Other than that the sampler behaves just as other ordinary sampler.
+
+Programmatic use of the plugin in JSR223 PreProcessor, for example to add, delete attachments from the code because there is exposed a getter: 'getAttachmentDefinition()':
+
+//add attachments
+ArrayList attList = new ArrayList();
+def att1 = ctx.getCurrentSampler().getAttachmentDefinition();
+
+att1.attachment = new File(pathToFile);
+att1.contentID ="someContentID";
+att1.contentType="application/xml"; //one of selections from the dropdown
+att1.type=1; //1 means resource, 2 means variable
+
+attList.add(att1);
+
+//confirm (set) adding all attachments
+ctx.getCurrentSampler().setAttachments(attList);
